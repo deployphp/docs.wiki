@@ -1,0 +1,2 @@
+- [Easy Deployment of PHP Applications with Deployer](http://www.sitepoint.com/deploying-php-applications-with-deployer/) -- by @Whyounes
+- [Deploying Yii with Deployer](https://jacmoe.dk/blog/2016/january/deploying-yii-with-deployer) -- by @jacmoe
